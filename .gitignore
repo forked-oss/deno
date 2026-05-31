@@ -51,3 +51,6 @@ Untitled*.ipynb
 
 # pyenv
 /.python-version
+
+# Weekly security audit artifacts
+.audit/
